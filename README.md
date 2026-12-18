@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=210&section=header&text=Chau%20Gia%20An&fontSize=42&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Business%20Analyst%20%E2%80%A2%20Information%20Systems&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=210&section=header&text=Chau%20Gia%20An&fontSize=42&fontAlignY=38&desc=You%20only%20live%20once%2C%20so%20you%20have%20to%20be%20careful%20%28%27%27%29%3E&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
 </div>
 
 <!-- Typing SVG -->
@@ -44,9 +44,11 @@ focus:
   - Workflow modeling (BPMN, UML), requirements analysis & relational data design
 ```
 
+- **Currently Working On:** A store management system for my family's electrical supply shop *(in progress)*
 - **Projects:** Built **Coffee Point of Sale** (offline-first Electron + React + Node.js desktop POS) and **EduPath** (full-stack React + Spring Boot + Oracle Database e-learning platform)
 - **Community:** Member at **Google Developer Group - UIT** (Sep 2024 – Apr 2026)
 - **Certifications:** TOEIC B2 (780 L&R, 170 Speaking, 165 Writing) · Google Career Certificates (Agile Project Management, Data Analysis with Python, Git & GitHub)
+- **Interests:** Retro handhelds & tinkering with classic Nintendo consoles like the 3DS (small community modder), plus exploring **Game Design**
 - **Status:** Seeking a **Full-Stack Engineering** or **Business Analyst** Internship / Trainee opportunity
 
 ---
