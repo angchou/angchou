@@ -26,7 +26,6 @@
   <a href="https://github.com/angchou">
     <img src="https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=70a5fd" alt="GitHub" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=angchou&style=for-the-badge&color=70a5fd&label=VIEWS" alt="Profile Views" />
 </div>
 
 <br />
